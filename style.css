@@ -1,0 +1,71 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #ff4b6e, #8e2de2);
+    color: #333;
+}
+
+.container {
+    max-width: 1000px;
+    margin: auto;
+    padding: 20px;
+    text-align: center;
+}
+
+.card {
+    background: white;
+    border-radius: 20px;
+    padding: 20px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+}
+
+img {
+    width: 100%;
+    max-width: 350px;
+    border-radius: 20px;
+}
+
+h1 {
+    color: #e6005c;
+    font-size: 2.5em;
+}
+
+.price {
+    font-size: 2em;
+    color: #8e2de2;
+    margin: 15px 0;
+}
+
+.btn {
+    display: inline-block;
+    padding: 15px 30px;
+    background: #ff4b6e;
+    color: white;
+    border-radius: 50px;
+    text-decoration: none;
+    font-size: 1.2em;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #e6005c;
+    transform: scale(1.05);
+}
+
+.features {
+    margin-top: 20px;
+    text-align: left;
+}
+
+.features li {
+    margin: 10px 0;
+}
+
+.badge {
+    background: #8e2de2;
+    color: white;
+    padding: 5px 15px;
+    border-radius: 20px;
+    display: inline-block;
+    margin-bottom: 10px;
+}
